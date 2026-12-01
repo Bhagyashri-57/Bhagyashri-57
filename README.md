@@ -3,11 +3,24 @@
 ![LeetCode Stats](https://leetcard.jacoblin.cool/cpatilbhagya?theme=light&font=Baloo)
 
 
-# 💻 Tech Stack
+## 🛠️ Tech Stack
 
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,python,js,mongodb,html,css,github,git&theme=light" />
-  <br/>
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=c,java,python,js" />
 </p>
 
+### 🌐 Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css" />
+</p>
+
+### 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
+
+### ⚙️ Developer Tools & Environments
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
