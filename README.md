@@ -27,7 +27,7 @@
 
 
 
-# 📊 My GitHub Analytics
+## 📊 My GitHub Analytics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bhagyashri-57&show_icons=true&theme=tokyonight)     ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhagyashri-57&layout=compact&theme=tokyonight)
 
