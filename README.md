@@ -26,7 +26,6 @@
 </p>
 
 
-# 📊 My GitHub Analytics
 
 # 📊 My GitHub Analytics
 
