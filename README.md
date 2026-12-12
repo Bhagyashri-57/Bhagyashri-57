@@ -24,3 +24,13 @@
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
+
+
+# 📊 My GitHub Analytics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cpatilbhagya&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cpatilbhagya&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=cpatilbhagya&theme=tokyonight)
+
