@@ -6,7 +6,7 @@
 ## 🛠️ Tech Stack
 
 ### 💻 Programming Languages
-<p>  
+<p>   
   <img src="https://skillicons.dev/icons?i=c,java,python,js" />
 </p>
 
