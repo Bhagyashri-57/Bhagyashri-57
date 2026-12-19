@@ -2,7 +2,7 @@
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/cpatilbhagya?theme=light&font=Baloo)   
   
-   
+    
 ## 🛠️ Tech Stack
   
 ### 💻 Programming Languages  
