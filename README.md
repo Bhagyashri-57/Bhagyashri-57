@@ -7,7 +7,7 @@
     
 ### 💻 Programming Languages   
 <p>    
-  <img src="https://skillicons.dev/icons?i=c,java,python,js" /> 
+  <img src="https://skillicons.dev/icons?i=c,java,python,js" />  
 </p>
 
 ### 🌐 Web Development
