@@ -18,7 +18,7 @@
 ### 🗄️ Databases 
 <p>  
   <img src="https://skillicons.dev/icons?i=mongodb" />
-</p>
+</p> 
 
 ### ⚙️ Developer Tools & Environments
 <p>
