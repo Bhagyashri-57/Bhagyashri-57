@@ -15,7 +15,7 @@
   <img src="https://skillicons.dev/icons?i=html,css" />
 </p>   
   
-### 🗄️ Databases 
+### 🗄️ Databases  
 <p>  
   <img src="https://skillicons.dev/icons?i=mongodb" />
 </p> 
