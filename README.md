@@ -2,9 +2,6 @@
   
 ![LeetCode Stats](https://leetcard.jacoblin.cool/cpatilbhagya?theme=light&font=Baloo)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Bhagyashri-57&label=Profile%20Views&color=8A2BE2&style=flat)
-
-              
 ## 🛠️ Tech Stack
     
 ### 💻 Programming Languages         
