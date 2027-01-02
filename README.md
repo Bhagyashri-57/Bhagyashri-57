@@ -8,7 +8,7 @@
 <p>  
   <img src="https://skillicons.dev/icons?i=c,java,python,js" /> 
 </p>       
-   
+  
 ### 🌐 Web Development
 <p>           
   <img src="https://skillicons.dev/icons?i=html,css" /> 
